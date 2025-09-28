@@ -1,0 +1,25 @@
+#Plugin will be use pirate uuid for player
+offline-mod: true
+
+
+
+limbo:
+  # File .schematic or "None"
+  schematic: "None"
+
+  # ONLY "OVER", "NETHER" or "END"
+  dimension: "END"
+  spawn:
+    x: 0.5
+    y: 65
+    z: 0.5
+    yaw: 0
+    pitch: 0
+
+form:
+  title: "BedrockAccounts"
+  info: "Enter your java nickname"
+  input: "Example - Notch"
+  enter: "Enter"
+  closed: "Form ben closed"
+  er-nick: "The nickname is incorrect! It must be 3-16 characters long, only letters, numbers, and _"
