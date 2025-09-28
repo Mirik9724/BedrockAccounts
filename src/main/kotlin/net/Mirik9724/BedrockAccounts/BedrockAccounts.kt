@@ -48,6 +48,8 @@ class BedrockAccounts @Inject constructor(private val server: ProxyServer) {
     fun onProxyInitialization(event: ProxyInitializeEvent) {
         log = LoggerFactory.getLogger("BedrockAccounts")
 
+        server.commandManager.register("nick", NickCommand())
+
         try {
             val configFile = Config.cloneConfigFromJar(resourcePath, targetDir)
             configData = Config.loadYamlConfig(configFile) as? Map<String, Any>
@@ -79,3 +81,4 @@ class BedrockAccounts @Inject constructor(private val server: ProxyServer) {
         BedrockPlayerChecker.logPlayerConnection(player)
     }
 }
+

@@ -12,6 +12,11 @@ import net.Mirik9724.BedrockAccounts.BedrockAccounts.Companion.log
 object InterNick {
     lateinit var NickWorld: Limbo
 
+    fun isValidMojangNickname(nick: String): Boolean {
+        val regex = Regex("^[A-Za-z0-9_]{1,16}$")
+        return regex.matches(nick)
+    }
+
     fun createLimboServer(factory: LimboFactory) {
         val dimension = if (Config.getData(conf, "limbo.dimension") == "NETHER") Dimension.NETHER else if (Config.getData(conf, "limbo.dimension") == "OVER") Dimension.OVERWORLD else Dimension.THE_END
 

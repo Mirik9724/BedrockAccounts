@@ -23,3 +23,6 @@ form:
   enter: "Enter"
   closed: "Form ben closed"
   er-nick: "The nickname is incorrect! It must be 3-16 characters long, only letters, numbers, and _"
+  usage: "Usage: /nick <nick>"
+  er-con: "Command only for player!"
+  pl-nick: "Yor nick - @nick"
